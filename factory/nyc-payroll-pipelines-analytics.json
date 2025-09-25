@@ -1,0 +1,9 @@
+{
+	"name": "nyc-payroll-pipelines-analytics",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "c3919a6f-5a2e-4003-91f6-b535ddb9f7b9",
+		"tenantId": "f958e84a-92b8-439f-a62d-4f45996b6d07"
+	}
+}
